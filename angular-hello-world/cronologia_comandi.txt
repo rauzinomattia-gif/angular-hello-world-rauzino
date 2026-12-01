@@ -1,0 +1,8 @@
+    1  node -v
+    2  npm i -g @angular/cli@22
+    3  ng version
+    4  git remote -v
+    5  ng new angular-hello-world --style=css --ssr=false
+    6  cd angular-hello-world
+    7  ng serve
+    8  history > cronologia_comandi.txt
